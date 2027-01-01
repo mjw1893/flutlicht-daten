@@ -1,5 +1,5 @@
 {
- "code": 17,
- "version": "0.17",
- "notes": "Fehlende Vereinswappen werden jetzt automatisch nachgeladen, zum Beispiel Kaiserslautern."
+ "code": 18,
+ "version": "0.18",
+ "notes": "Live zeigt jetzt nur die gewählte Liga, mit allen Partien des nächsten Spieltags."
 }
