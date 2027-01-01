@@ -1,5 +1,5 @@
 {
- "code": 20,
- "version": "0.20",
- "notes": "Neuer Bereich UFC: kommende Events mit Kämpfen, Ort und deutscher Uhrzeit, dazu Ergebnisse."
+ "code": 21,
+ "version": "0.21",
+ "notes": "Oktagon MMA jetzt unterteilt in Titelkampf, Main Card und Prelims."
 }
