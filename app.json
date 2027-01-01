@@ -1,5 +1,5 @@
 {
- "code": 19,
- "version": "0.19",
- "notes": "Neuer Bereich Oktagon MMA: kommende Events mit Kämpfen, Ort und Uhrzeit, dazu Ergebnisse."
+ "code": 20,
+ "version": "0.20",
+ "notes": "Neuer Bereich UFC: kommende Events mit Kämpfen, Ort und deutscher Uhrzeit, dazu Ergebnisse."
 }
