@@ -1,0 +1,726 @@
+{
+ "key": "bl1/2026",
+ "day": 15,
+ "asOf": "2027-01-01T13:20:00Z",
+ "teams": {
+  "6": {
+   "f": "4-2-3-1",
+   "xi": [
+    "Flekken",
+    "Quansah,Tapsoba,Medina,Gutiérrez",
+    "E. Fernández,A. García",
+    "Diaby,Maza,Moreira",
+    "Schick"
+   ],
+   "info": [
+    [
+     "v",
+     "Eichhorn",
+     "nach Erkrankung im Aufbau, Debüt für Februar geplant",
+     "LigaInsider"
+    ],
+    [
+     "f",
+     "Andrich",
+     "Wadenverletzung, Rückkehr im neuen Jahr erwartet",
+     "Oddschecker"
+    ],
+    [
+     "f",
+     "Terrier",
+     "Trainingsrückstand nach Oberschenkelverletzung",
+     "fussballnationalmannschaft.net"
+    ]
+   ]
+  },
+  "7": {
+   "f": "3-4-2-1",
+   "xi": [
+    "A. Meyer/Kobel",
+    "Gadou,?Anton,Schlotterbeck",
+    "?Ryerson,Bellingham,Veerman,Beier",
+    "Chukwuemeka,Fábio Silva",
+    "Guirassy"
+   ],
+   "info": [
+    [
+     "s",
+     "Anton",
+     "Rot in Leipzig, drei Spiele gesperrt",
+     "kicker"
+    ],
+    [
+     "s",
+     "Ryerson",
+     "Gelb-Rot in Leipzig, nur gegen Mainz gesperrt",
+     "dpa"
+    ],
+    [
+     "v",
+     "Can",
+     "Kreuzbandriss, Rückkehr Ende Januar erwartet",
+     "Medienberichte"
+    ],
+    [
+     "v",
+     "Konstantelias",
+     "Kreuzbandriss, frühestens Februar",
+     "Medienberichte"
+    ],
+    [
+     "f",
+     "Kobel",
+     "Knie-OP, soll Anfang Januar zurück sein. Ob es für Mainz reicht, ist offen",
+     "90min"
+    ],
+    [
+     "g",
+     "Frimpong",
+     "Leihe aus Liverpool im Gespräch, von keinem Verein bestätigt",
+     "fussballnationalmannschaft.net"
+    ]
+   ]
+  },
+  "9": {
+   "f": "3-4-2-1",
+   "xi": [
+    "Karius",
+    "Ayhan,Katić,Kuruçay",
+    "Gantenbein/V. Becker,El-Faouzi,Tanaka,Ljubičić/Gosens",
+    "Karaman/Aouchiche,Hwang",
+    "Sylla"
+   ],
+   "info": [
+    [
+     "v",
+     "Dina Ebimbe",
+     "Oberschenkelverletzung, bis auf Weiteres",
+     "sport1"
+    ],
+    [
+     "f",
+     "Wöber, Schallenberg, Lasme, Vozar",
+     "standen im Dezember auf der Ausfallliste",
+     "schalketotal"
+    ],
+    [
+     "f",
+     "V. Becker",
+     "fehlte zuletzt krank",
+     "bundesliga.com"
+    ],
+    [
+     "r",
+     "Gosens",
+     "keine Bänderverletzung am Knie, zum Trainingsstart erwartet",
+     "absolutfussball"
+    ]
+   ]
+  },
+  "16": {
+   "f": "4-2-3-1",
+   "xi": [
+    "Seimen",
+    "Assignon,Jeltsch,Jaquez/Chabot,Mittelstädt",
+    "Karazor,?Stiller",
+    "Tiago Tomás,El Khannouss,Führich",
+    "Demirović/Undav"
+   ],
+   "info": [
+    [
+     "s",
+     "Stiller",
+     "Gelb-Rot in Freiburg, fehlt gegen Augsburg",
+     "dpa"
+    ],
+    [
+     "r",
+     "Chabot",
+     "Oberschenkel, soll gegen Augsburg wieder dabei sein",
+     "fussballnationalmannschaft.net"
+    ],
+    [
+     "r",
+     "Spalt",
+     "Hüftbeuger, soll gegen Augsburg wieder dabei sein",
+     "fussballnationalmannschaft.net"
+    ],
+    [
+     "f",
+     "L. Sauer",
+     "seit Ende Oktober verletzt gemeldet, aktueller Stand nicht gefunden",
+     "ms-aktuell"
+    ],
+    [
+     "g",
+     "Arévalo",
+     "Leihstürmer könnte früher zurückgeholt werden",
+     "Stuttgarter Nachrichten"
+    ]
+   ]
+  },
+  "31": {
+   "f": "3-4-2-1",
+   "xi": [
+    "Noll",
+    "Götze,Scheller,Sticker/Hansen",
+    "ter Horst,Castañeda,Baack,Obermair",
+    "Marino,Zeitler",
+    "Tigges"
+   ],
+   "info": [
+    [
+     "v",
+     "Curda",
+     "Oberschenkelbruch",
+     "Comunio-Magazin"
+    ],
+    [
+     "f",
+     "Gayret",
+     "nach Kreuzbandriss auf dem Weg zurück",
+     "Comunio-Magazin"
+    ],
+    [
+     "f",
+     "M. Hansen",
+     "fehlte zuletzt nach Gehirnerschütterung",
+     "OneFootball"
+    ]
+   ]
+  },
+  "40": {
+   "f": "4-2-3-1",
+   "xi": [
+    "Urbig",
+    "Stanišić,Upamecano,Kim,Davies/Brown",
+    "Kimmich,Pavlović/Bischof",
+    "Olise,Karl,Díaz",
+    "Gnabry"
+   ],
+   "info": [
+    [
+     "v",
+     "Kane",
+     "Syndesmosebandriss, frühestens Mitte Februar",
+     "Spox"
+    ],
+    [
+     "v",
+     "Musiala",
+     "Muskelfaserriss, Rückkehr eher Mitte oder Ende Januar",
+     "90min"
+    ],
+    [
+     "v",
+     "Laimer",
+     "Sehnen-OP, drei bis vier Monate Pause",
+     "Particle"
+    ],
+    [
+     "v",
+     "Saibari",
+     "Bandverletzung am Sprunggelenk, kein Termin",
+     "Spox"
+    ],
+    [
+     "f",
+     "Neuer",
+     "Sehnenteilriss am Fuß, peilt den Januar an",
+     "Particle"
+    ],
+    [
+     "f",
+     "Pavlović",
+     "fehlte zuletzt mit Infekt",
+     "fussballnationalmannschaft.net"
+    ],
+    [
+     "r",
+     "Kimmich",
+     "Rotsperre abgesessen",
+     "RotoWire"
+    ],
+    [
+     "g",
+     "Ngumoha",
+     "Interesse am Liverpooler laut Sky, nichts bestätigt",
+     "Sky"
+    ]
+   ]
+  },
+  "65": {
+   "f": "4-3-3",
+   "xi": [
+    "Zieler/Schwäbe",
+    "Sebulonsen,Simpson-Pusey,Lochoshvili,Sosa",
+    "Krauß,Okon-Engstler,Jóhannesson",
+    "Moore,Maina?,S. El Mala"
+   ],
+   "info": [
+    [
+     "v",
+     "Ache",
+     "Muskelverletzung, fehlt vorerst",
+     "come-on-fc"
+    ],
+    [
+     "v",
+     "Dallinga",
+     "Kreuzbandriss, Saison-Aus",
+     "come-on-fc"
+    ],
+    [
+     "v",
+     "Hübers",
+     "Langzeitausfall nach Knieverletzung",
+     "come-on-fc"
+    ],
+    [
+     "f",
+     "Schwäbe",
+     "Rücken, steigt zum Auftakt teilweise wieder ein",
+     "Geissblog"
+    ],
+    [
+     "f",
+     "Skhiri",
+     "Syndesmoseriss, steigt teilweise wieder ein",
+     "Geissblog"
+    ],
+    [
+     "f",
+     "Castro-Montes, Schmied",
+     "nach Muskelverletzungen teilweise wieder dabei",
+     "Geissblog"
+    ],
+    [
+     "r",
+     "Thielmann",
+     "Entwarnung am Oberschenkel, soll ab 2. Januar trainieren",
+     "Geissblog"
+    ],
+    [
+     "g",
+     "Neuer Stürmer",
+     "der FC soll einen Angreifer suchen, ein Name ist nicht bekannt",
+     "fussballnationalmannschaft.net"
+    ]
+   ]
+  },
+  "80": {
+   "f": "3-3-2-2",
+   "xi": [
+    "Rönnow",
+    "M. Friedrich,Querfeld,van den Bosch/Köhn",
+    "Trimmel,Aebischer,Rothe",
+    "Jeong,Kemlein",
+    "Ilić,Latte Lath"
+   ],
+   "info": [
+    [
+     "f",
+     "Khedira",
+     "Fußprobleme, fehlte zuletzt",
+     "Tagesspiegel"
+    ],
+    [
+     "f",
+     "Uduokhai",
+     "arbeitet wieder mit dem Ball",
+     "LigaInsider"
+    ],
+    [
+     "f",
+     "Nsoki",
+     "Reha, nach der Winterpause wieder eine Option",
+     "LigaInsider"
+    ],
+    [
+     "f",
+     "Juranović",
+     "fehlt weiterhin, Rückkehr offen",
+     "LigaInsider"
+    ],
+    [
+     "f",
+     "Markgraf",
+     "fehlte zuletzt verletzt",
+     "Yahoo Sports"
+    ],
+    [
+     "r",
+     "Köhn",
+     "Gelb-Rot-Sperre abgesessen",
+     "Yahoo Sports"
+    ]
+   ]
+  },
+  "81": {
+   "f": "3-3-2-2",
+   "xi": [
+    "Zentner",
+    "da Costa,Gruber,Posch",
+    "Widmer,Martel/Sano,Mwene/Caci",
+    "Lee,Amiri",
+    "Tietz,Becker"
+   ],
+   "info": [
+    [
+     "v",
+     "Potulski",
+     "Muskelbündelriss im Oberschenkel, noch in der Reha",
+     "kicker"
+    ],
+    [
+     "v",
+     "Hollerbach",
+     "Saison-Aus",
+     "fussballnationalmannschaft.net"
+    ],
+    [
+     "f",
+     "Sano",
+     "Augenprellung, trainierte zum Auftakt nur individuell",
+     "kicker"
+    ],
+    [
+     "f",
+     "Silas",
+     "trainierte zum Auftakt nur individuell",
+     "kicker"
+    ],
+    [
+     "f",
+     "Caci",
+     "fehlte zuletzt krank, aktueller Stand nicht gefunden",
+     "Spielberichte"
+    ],
+    [
+     "f",
+     "da Costa",
+     "fehlte zum Trainingsauftakt nach Magen-Darm-Infekt",
+     "kicker"
+    ],
+    [
+     "r",
+     "Kohr",
+     "nach Syndesmose-OP wieder voll belastbar, Option für die Startelf",
+     "kicker"
+    ]
+   ]
+  },
+  "87": {
+   "f": "3-4-2-1",
+   "xi": [
+    "Batz",
+    "Diks,Itakura/Vitík,Chiarodia",
+    "Scally,Uno,Neuhaus,Castrop",
+    "Honorat,Mohya",
+    "Kleindienst"
+   ],
+   "info": [
+    [
+     "v",
+     "Leopold",
+     "Kreuzbandriss",
+     "LigaInsider"
+    ],
+    [
+     "v",
+     "Ullrich",
+     "Ausfall bis 13. Januar gemeldet",
+     "fussballheute"
+    ],
+    [
+     "f",
+     "Hashioka",
+     "Muskelverletzung, Rückkehr 2027 erwartet",
+     "bmg-news"
+    ],
+    [
+     "f",
+     "Fleck, Sander",
+     "vor Weihnachten fraglich, aktueller Stand nicht gefunden",
+     "buli-tipphilfe"
+    ],
+    [
+     "g",
+     "Vitík",
+     "Leihe aus Bologna steht laut Sky bevor, Medizincheck am 2. Januar. Startelf gegen Bayern möglich",
+     "wette.de, LigaInsider"
+    ]
+   ]
+  },
+  "91": {
+   "f": "4-2-3-1",
+   "xi": [
+    "Kauã Santos/Atubolu",
+    "Knauff,Maluze,Brassier,?Baum",
+    "?Onyedika,Aséko",
+    "Doan,Uzun,Chaïbi?",
+    "Burkardt"
+   ],
+   "info": [
+    [
+     "s",
+     "Onyedika",
+     "fünfte Gelbe Karte. Højlund, Götze oder Chaïbi gelten als Ersatz",
+     "90min, schalketotal"
+    ],
+    [
+     "s",
+     "Baum",
+     "Rot in Leverkusen, ein Spiel gesperrt",
+     "schalketotal"
+    ],
+    [
+     "f",
+     "Koch",
+     "Oberschenkel-OP, Rückkehr 2027 ohne genaues Datum",
+     "radiofrankfurt"
+    ],
+    [
+     "f",
+     "Atubolu",
+     "fehlte zum Trainingsauftakt krank",
+     "sge4ever"
+    ],
+    [
+     "f",
+     "Chaïbi",
+     "in Leverkusen mit Knöchelproblemen ausgewechselt",
+     "t-online"
+    ],
+    [
+     "r",
+     "O. Højlund",
+     "nach Sprunggelenksproblemen wieder im Mannschaftstraining",
+     "radiofrankfurt"
+    ]
+   ]
+  },
+  "95": {
+   "f": "3-4-2-1",
+   "xi": [
+    "Dahmen",
+    "Bah,Keitel,Brackelmann",
+    "M. Wolf,Massengo/Fellhauer,Rieder,Behrens",
+    "Kade,Claude-Maurice",
+    "Gregoritsch"
+   ],
+   "info": [
+    [
+     "v",
+     "Matsima",
+     "Zahn-OP, fehlt einige Wochen",
+     "tipsterio"
+    ],
+    [
+     "f",
+     "Mounié",
+     "soll Anfang Januar zurückkehren",
+     "tipsterio"
+    ],
+    [
+     "f",
+     "Fellhauer",
+     "Schlag vor dem letzten Spiel, aktueller Stand nicht gefunden",
+     "OneFootball"
+    ]
+   ]
+  },
+  "100": {
+   "f": "3-3-2-2",
+   "xi": [
+    "Heuer Fernandes/Tangvik",
+    "Bornauw,Vušković,Torunarigha",
+    "El Ouahdi,Capaldo,Møller Wolfe",
+    "Adeline,Grønbæk",
+    "Daka/Stange,Røssing-Lelesiit"
+   ],
+   "info": [
+    [
+     "v",
+     "Remberg",
+     "Kreuzbandriss, wohl Saison-Aus",
+     "hsv.de"
+    ],
+    [
+     "v",
+     "Omari",
+     "Syndesmosebandriss",
+     "hsv.de"
+    ],
+    [
+     "f",
+     "Heuer Fernandes",
+     "fehlte zuletzt mit Infekt",
+     "hsv.de"
+    ],
+    [
+     "f",
+     "Muheim, Nadir",
+     "teilweise Rückkehr zum Jahresbeginn in Aussicht",
+     "hsv.de"
+    ],
+    [
+     "f",
+     "Poulsen",
+     "Wadenverletzung, aktueller Stand nicht gefunden",
+     "nurdieraute"
+    ]
+   ]
+  },
+  "112": {
+   "f": "4-2-3-1",
+   "xi": [
+    "Backhaus",
+    "Kübler,Ginter,Lienhart,Treu",
+    "M. Eggestein,Engelhardt",
+    "Beste,Y. Suzuki,Grifo",
+    "Höler/Matanović"
+   ],
+   "info": [
+    [
+     "f",
+     "Scherhant",
+     "Zehenverletzung, aktueller Stand nicht gefunden",
+     "buli-tipphilfe"
+    ],
+    [
+     "f",
+     "Muslija",
+     "Aufbautraining nach Kreuzbandriss",
+     "fussballnationalmannschaft.net"
+    ]
+   ]
+  },
+  "134": {
+   "f": "4-2-3-1",
+   "xi": [
+    "Hein",
+    "Arthur,Pieper,Friedl,Schmetgens/Deman",
+    "Reis,Lynen",
+    "Njinmah,Dinkci,Grüll",
+    "Füllkrug"
+   ],
+   "info": [
+    [
+     "v",
+     "Stage",
+     "schwere Oberschenkelverletzung, für Union wohl zu früh",
+     "Deichstube"
+    ],
+    [
+     "v",
+     "Weiser",
+     "Rückkehr im Lauf des Januars oder erst im Februar",
+     "LigaInsider, kicker"
+    ],
+    [
+     "v",
+     "Musah",
+     "frühestens im Februar",
+     "Deichstube"
+    ],
+    [
+     "f",
+     "Topp",
+     "nach Kreuzbandriss seit Dezember im Mannschaftstraining",
+     "Deichstube"
+    ],
+    [
+     "f",
+     "N’Diaye, Agu",
+     "fehlten zuletzt oder waren fraglich",
+     "Eurosport"
+    ],
+    [
+     "r",
+     "Friedl",
+     "Sperre abgesessen",
+     "Deichstube"
+    ],
+    [
+     "r",
+     "Regeer",
+     "nach Gehirnerschütterung wieder fit",
+     "Deichstube"
+    ],
+    [
+     "r",
+     "Deman",
+     "Kandidat für das Spiel gegen Union",
+     "kicker"
+    ]
+   ]
+  },
+  "175": {
+   "f": "3-4-2-1",
+   "xi": [
+    "Baumann",
+    "Coufal,Hranáč,Machida",
+    "Daghim,Rots,Avdullahu,Wimmer/Prass",
+    "Conté,Asllani",
+    "Hložek"
+   ],
+   "info": [
+    [
+     "f",
+     "Kabak",
+     "fehlte zuletzt, Grund wird unterschiedlich angegeben",
+     "fussballnationalmannschaft.net, buli-tipphilfe"
+    ]
+   ]
+  },
+  "198": {
+   "f": "4-2-3-1",
+   "xi": [
+    "Kristof",
+    "Sirch,Pinckert,Rohr,Günther",
+    "Keidel,Poreba",
+    "Petkov,Onyeka,Zimmerschied",
+    "Futkeu"
+   ],
+   "info": [
+    [
+     "f",
+     "Campbell",
+     "Knöchelverletzung, fehlte zuletzt. Rückkehr nicht gemeldet",
+     "kicker"
+    ]
+   ]
+  },
+  "1635": {
+   "f": "4-2-3-1",
+   "xi": [
+    "Vandevoordt",
+    "Henrichs,Orban,Lukeba/Esteve,Raum",
+    "El Aynaoui,Banzuzi",
+    "Gruda,Baumgartner,Nusa",
+    "Nkunku"
+   ],
+   "info": [
+    [
+     "f",
+     "Seiwald",
+     "Muskelfaserriss in der Wade, 2026 ausgefallen. Stand für Januar offen",
+     "kicker"
+    ],
+    [
+     "f",
+     "Ouédraogo",
+     "absolviert wieder Teile des Mannschaftstrainings",
+     "fussballnationalmannschaft.net"
+    ],
+    [
+     "f",
+     "Guiu",
+     "Sehnenverletzung am Oberschenkel, steht vor der Rückkehr",
+     "fussballnationalmannschaft.net"
+    ]
+   ]
+  }
+ }
+}
