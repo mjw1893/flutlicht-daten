@@ -1,8 +1,12 @@
 {
- "code": 28,
- "version": "0.28",
- "notes": "Neu in 0.28: Die letzten drei Updates stehen als Liste im Update-Hinweis und einmal nach der Installation. Neu in 0.27: Live-Ticker mit einem Schalter ganz oben im Spiel einschalten, auch schon vor dem Anpfiff. Neu in 0.26: Live-Ticker aufs Handy: Tore, Halbzeit und Abpfiff als Benachrichtigung.",
+ "code": 29,
+ "version": "0.29",
+ "notes": "Neu in 0.29: Offizielle Aufstellungen und alle Wechsel im Spiel, live mit Karten, Toren und Bank. Neu in 0.28: Die letzten drei Updates stehen als Liste im Update-Hinweis und einmal nach der Installation. Neu in 0.27: Live-Ticker mit einem Schalter ganz oben im Spiel einschalten, auch schon vor dem Anpfiff.",
  "log": [
+  {
+   "version": "0.29",
+   "notes": "Offizielle Aufstellungen und alle Wechsel im Spiel, live mit Karten, Toren und Bank."
+  },
   {
    "version": "0.28",
    "notes": "Die letzten drei Updates stehen als Liste im Update-Hinweis und einmal nach der Installation."
@@ -10,10 +14,6 @@
   {
    "version": "0.27",
    "notes": "Live-Ticker mit einem Schalter ganz oben im Spiel einschalten, auch schon vor dem Anpfiff."
-  },
-  {
-   "version": "0.26",
-   "notes": "Live-Ticker aufs Handy: Tore, Halbzeit und Abpfiff als Benachrichtigung."
   }
  ]
 }
