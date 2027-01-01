@@ -7,3 +7,4 @@ Das ist eine eigene, inoffizielle Prognose aus öffentlichen Meldungen. Alle Ang
 - `lineups.json`: die Daten
 - `check.js`: Prüfung vor jeder Änderung
 - `CLAUDE.md`: Anleitung für die regelmäßige Aktualisierung
+- `flutlicht.apk`, `app.json`: neueste App-Version und ihre Beschreibung für den Update-Knopf
