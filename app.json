@@ -1,5 +1,5 @@
 {
- "code": 16,
- "version": "0.16",
- "notes": "Laufende Darts-Spiele stehen nur noch im Bereich Darts, nicht mehr bei 1. und 2. Liga."
+ "code": 17,
+ "version": "0.17",
+ "notes": "Fehlende Vereinswappen werden jetzt automatisch nachgeladen, zum Beispiel Kaiserslautern."
 }
