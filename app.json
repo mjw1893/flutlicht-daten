@@ -1,5 +1,5 @@
 {
- "code": 18,
- "version": "0.18",
- "notes": "Live zeigt jetzt nur die gewählte Liga, mit allen Partien des nächsten Spieltags."
+ "code": 19,
+ "version": "0.19",
+ "notes": "Neuer Bereich Oktagon MMA: kommende Events mit Kämpfen, Ort und Uhrzeit, dazu Ergebnisse."
 }
