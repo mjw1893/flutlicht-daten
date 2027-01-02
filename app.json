@@ -1,8 +1,12 @@
 {
- "code": 30,
- "version": "0.30",
- "notes": "Neu in 0.30: 3. Liga mit Spielen, Tabelle, Torjägern, Live-Ticker und Statistik. Neu in 0.29: Offizielle Aufstellungen und alle Wechsel im Spiel, live mit Karten, Toren und Bank. Neu in 0.28: Die letzten drei Updates stehen als Liste im Update-Hinweis und einmal nach der Installation.",
+ "code": 31,
+ "version": "0.31",
+ "notes": "Neu in 0.31: TV-Übertragung bei jedem Spiel: Sender, genauer Sky- oder DAZN-Kanal und Stream. Neu in 0.30: 3. Liga mit Spielen, Tabelle, Torjägern, Live-Ticker und Statistik. Neu in 0.29: Offizielle Aufstellungen und alle Wechsel im Spiel, live mit Karten, Toren und Bank.",
  "log": [
+  {
+   "version": "0.31",
+   "notes": "TV-Übertragung bei jedem Spiel: Sender, genauer Sky- oder DAZN-Kanal und Stream."
+  },
   {
    "version": "0.30",
    "notes": "3. Liga mit Spielen, Tabelle, Torjägern, Live-Ticker und Statistik."
@@ -10,10 +14,6 @@
   {
    "version": "0.29",
    "notes": "Offizielle Aufstellungen und alle Wechsel im Spiel, live mit Karten, Toren und Bank."
-  },
-  {
-   "version": "0.28",
-   "notes": "Die letzten drei Updates stehen als Liste im Update-Hinweis und einmal nach der Installation."
   }
  ]
 }
