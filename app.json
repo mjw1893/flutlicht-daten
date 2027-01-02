@@ -1,8 +1,12 @@
 {
- "code": 29,
- "version": "0.29",
- "notes": "Neu in 0.29: Offizielle Aufstellungen und alle Wechsel im Spiel, live mit Karten, Toren und Bank. Neu in 0.28: Die letzten drei Updates stehen als Liste im Update-Hinweis und einmal nach der Installation. Neu in 0.27: Live-Ticker mit einem Schalter ganz oben im Spiel einschalten, auch schon vor dem Anpfiff.",
+ "code": 30,
+ "version": "0.30",
+ "notes": "Neu in 0.30: 3. Liga mit Spielen, Tabelle, Torjägern, Live-Ticker und Statistik. Neu in 0.29: Offizielle Aufstellungen und alle Wechsel im Spiel, live mit Karten, Toren und Bank. Neu in 0.28: Die letzten drei Updates stehen als Liste im Update-Hinweis und einmal nach der Installation.",
  "log": [
+  {
+   "version": "0.30",
+   "notes": "3. Liga mit Spielen, Tabelle, Torjägern, Live-Ticker und Statistik."
+  },
   {
    "version": "0.29",
    "notes": "Offizielle Aufstellungen und alle Wechsel im Spiel, live mit Karten, Toren und Bank."
@@ -10,10 +14,6 @@
   {
    "version": "0.28",
    "notes": "Die letzten drei Updates stehen als Liste im Update-Hinweis und einmal nach der Installation."
-  },
-  {
-   "version": "0.27",
-   "notes": "Live-Ticker mit einem Schalter ganz oben im Spiel einschalten, auch schon vor dem Anpfiff."
   }
  ]
 }
